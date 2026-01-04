@@ -1,0 +1,23 @@
+# Development and Testing Dependencies
+
+# Include all production requirements
+-r requirements.txt
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-mock>=3.11.0
+
+# Code Quality
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.4.0
+pylint>=2.17.0
+
+# Jupyter Notebooks
+jupyter>=1.0.0
+ipykernel>=6.25.0
+nbconvert>=7.7.0
+
+# Type Hints
+pandas-stubs>=2.0.0
